@@ -1,0 +1,8 @@
+# Exécutable et fichiers objets
+crashTech
+*.o
+obj/
+
+# Fichiers de données (trop lourds pour GitHub)
+*.csv
+donnees/
