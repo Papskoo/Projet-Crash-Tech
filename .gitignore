@@ -1,0 +1,16 @@
+
+# Fichiers compilés
+*.o
+*.out
+crashTech
+
+# Données volumineuses (CSV du projet)
+donnees/*
+!donnees/.gitkeep
+
+# Fichiers de valgrind / débogage
+vgcore.*
+*.log
+
+# Réglages d'éditeur
+.vscode/
