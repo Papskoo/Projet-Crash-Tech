@@ -3,6 +3,7 @@
 #include "mode_annee.h"
 #include "mode_age.h"
 #include "mode_accident.h"
+#include "mode_bonus.h"
 
 int main(int argc, char *argv[]) {
     if (argc != 3) {
@@ -20,6 +21,9 @@ int main(int argc, char *argv[]) {
         executer_mode_age(fichier);
     } else if (strcmp(mode, "CRASH_DATA") == 0) {
         executer_mode_accident(fichier);
+    }
+      else if (strcmp(mode, "PLACE_DU_MORT") == 0) {
+        executer_mode_place_du_mort(fichier);
     } else {
         printf("Erreur : mode '%s' inconnu.\n", mode);
         return 1;
