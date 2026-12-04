@@ -161,16 +161,28 @@ void executer_mode_age(char *nom_fichier) {
         if (choix == 1) {
             int type = 0, genre = 0;
             printf("Type (0=Tous, 1=Conducteur, 2=Passager, 3=Pieton) : ");
-            scanf("%d", &type);
+            if (scanf("%d", &type) != 1) {
+                while (getchar() != '\n');
+                type = 0;
+            }
             printf("Filtre genre (0=Tous, 1=Homme, 2=Femme) : ");
-            scanf("%d", &genre);
+            if (scanf("%d", &genre) != 1) {
+                while (getchar() != '\n');
+                genre = 0;
+            }
             afficher_pyramide(liste_ages, genre, type);
         } else if (choix == 2) {
             int genre = 0, type = 0;
             printf("Genre (0=Tous, 1=Homme, 2=Femme) : ");
-            scanf("%d", &genre);
+            if (scanf("%d", &genre) != 1) {
+                while (getchar() != '\n');
+                genre = 0;
+            }
             printf("Filtre type (0=Tous, 1=Conducteur, 2=Passager, 3=Pieton) : ");
-            scanf("%d", &type);
+            if (scanf("%d", &type) != 1) {
+                while (getchar() != '\n');
+                type = 0;
+            }
             afficher_pyramide(liste_ages, genre, type);
         } else if (choix == 0) {
             printf("Fermeture du programme.\n");
