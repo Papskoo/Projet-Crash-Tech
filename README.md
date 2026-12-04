@@ -5,7 +5,7 @@ L'application permet d'analyser un paquet de données massif (~90 Mo, plus d'1,2
 
 ## Équipe
 * Chady Mortady
-* Zajacrue-hue Hugo
+* Zajac-Rue Hugo
 * Baccouche Fadi
 
 ---
